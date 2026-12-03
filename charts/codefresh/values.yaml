@@ -36,7 +36,7 @@ seed:
     image:
       registry: us-docker.pkg.dev/codefresh-inc/public-gcr-io
       repository: codefresh/mongosh
-      tag: 2.8.3-cf-1
+      tag: 2.8.3-cf-2
     # -- Root user in plain text (required ONLY for seed job!).
     mongodbRootUser: "root"
     # -- Root user from existing secret
@@ -479,7 +479,7 @@ hooks:
     image:
       registry: us-docker.pkg.dev/codefresh-inc/public-gcr-io
       repository: codefresh/mongosh
-      tag: 2.8.3-cf-1
+      tag: 2.8.3-cf-2
     affinity: {}
     nodeSelector:
       kubernetes.io/arch: amd64
@@ -535,7 +535,7 @@ postgresqlCleanJob:
 # @default -- See below
 runtimeImages:
   COMPOSE_IMAGE: quay.io/codefresh/compose:1.8.3@sha256:44f6f5b56cf55673eb5aeda25aa08ed2fd4322cc95dd7714e8f23564e336ddce
-  CONTAINER_LOGGER_IMAGE: quay.io/codefresh/cf-container-logger:2.0.52@sha256:06a668471debefdef0efbff0a49fedfbb94e5d2953ca34590f5fc726d1732239
+  CONTAINER_LOGGER_IMAGE: quay.io/codefresh/cf-container-logger:2.0.53@sha256:de0f8f14863a48b6d617bee950992f23d1366f9c8ce1600e8df20fd7b2abb7a3
   DIND_IMAGE: quay.io/codefresh/dind:3.1.1@sha256:f29ce5885ffca6599b93ca3755ef6f2f34b5b544ca651415a7f34a9c0d00830a
   DOCKER_BUILDER_IMAGE: quay.io/codefresh/cf-docker-builder:1.7.24@sha256:737070a65f03ea41377e2c50b140632eed1905ebf58a2549ac4c387913a2aa51
   DOCKER_PULLER_IMAGE: quay.io/codefresh/cf-docker-puller:8.0.80@sha256:049ac17a51ac6deb14dbe0a690729eacd91262002ba6d144555613d75247c2af
@@ -878,7 +878,7 @@ cfsign:
       image:
         registry: us-docker.pkg.dev/codefresh-inc/public-gcr-io
         repository: codefresh/curl
-        tag: 8.23.0
+        tag: 8.23.0-cf-1
   affinity: {}
   nodeSelector: {}
   podSecurityContext: {}
@@ -1328,12 +1328,12 @@ builder:
       image:
         registry: us-docker.pkg.dev/codefresh-inc/public-gcr-io
         repository: codefresh/curl
-        tag: 8.23.0
+        tag: 8.23.0-cf-1
   container:
     image:
       registry: quay.io
       repository: codefresh/dind
-      tag: 3.0.35
+      tag: 3.1.1
   affinity: {}
   nodeSelector: {}
   podSecurityContext: {}
