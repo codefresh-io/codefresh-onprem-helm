@@ -1,7 +1,7 @@
 apiVersion: v2
 description: Helm Chart for Codefresh On-Prem
 name: codefresh
-version: 0.0.0
+version: 2.13.6
 keywords:
   - codefresh
 home: https://codefresh.io/
@@ -20,14 +20,19 @@ annotations:
   # artifacthub.io/changes: |
   #   - kind:
   #     description: ""
-  artifacthub.io/changes: "- kind: added\n  description: 'Add support for API keys IP allowlist. Early access.'\n- kind: changed\n  description: 'update \"cfapi\" to 22.8.7-onprem-13bae1c'\n- kind: changed\n  description: 'update \"cfui\" to 14.100.20-onprem-f7d5126'      \n- kind: changed\n  description: 'update \"argo-platform\" to 1.4119.0-onprem-502b2fe'      \n- kind: security\n  description: 'Update \"cf-platform-analytics\" to 0.54.8. Fix various security vulnerabilities'\n- kind: security\n  description: 'Update hermes up to 0.22.12. Fix various security vulnerabilities'\n- kind: security\n  description: 'Update nomios up to 0.12.3. Fix various security vulnerabilities'\n- kind: security\n  description: 'Update cronus up to 0.9.5. Fix various security vulnerabilities'\n- kind: security\n  description: 'Update helm-repo-manager up to 0.23.7. Fix various security vulnerabilities'\n"
+  artifacthub.io/changes: |
+    - kind: changed
+      description: 'Release 2.13.6'
+      links:
+        - name: 'Release notes'
+          url: 'https://github.com/codefresh-io/codefresh-onprem-helm/releases/tag/codefresh-2.13.6'
 dependencies:
   - name: cf-common
     repository: oci://quay.io/codefresh/charts
-    version: 0.18.1
+    version: 0.35.0
   - name: internal-gateway
     repository: oci://quay.io/codefresh/charts
-    version: 0.12.5
+    version: 0.13.1
     condition: internal-gateway.enabled
   - name: consul
     version: 11.4.32
@@ -88,7 +93,7 @@ dependencies:
     tags:
       - cf-internal
   - name: cfsign
-    version: 1.8.26
+    version: 1.8.27
     repository: oci://quay.io/codefresh/charts
     condition: cfsign.enabled
     tags:
@@ -268,25 +273,25 @@ dependencies:
     tags:
       - cf-internal
   - name: helm-repo-manager
-    version: 0.23.10
+    version: 0.23.14
     repository: oci://quay.io/codefresh/charts
     condition: helm-repo-manager.enabled
     tags:
       - cf-internal
   - name: hermes
-    version: 0.22.18
+    version: 0.22.22
     repository: oci://quay.io/codefresh/charts
     condition: hermes.enabled
     tags:
       - cf-internal
   - name: nomios
-    version: 0.12.9
+    version: 0.12.14
     repository: oci://quay.io/codefresh/charts
     condition: hermes.enabled
     tags:
       - cf-internal
   - name: cronus
-    version: 0.9.11
+    version: 0.9.15
     repository: oci://quay.io/codefresh/charts
     condition: hermes.enabled
     tags:
@@ -306,13 +311,13 @@ dependencies:
     tags:
       - cf-internal
   - name: argo-platform
-    version: 1.4187.0
+    version: 1.4191.0-onprem-be0aee0
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
     tags:
       - cf-internal
   - name: argo-hub-platform
-    version: 0.1.54
+    version: 0.1.61
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
     tags:
