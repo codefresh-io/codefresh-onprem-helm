@@ -24,10 +24,10 @@ annotations:
 dependencies:
   - name: cf-common
     repository: oci://quay.io/codefresh/charts
-    version: 0.18.1
+    version: 0.35.0
   - name: internal-gateway
     repository: oci://quay.io/codefresh/charts
-    version: 0.12.5
+    version: 0.13.1
     condition: internal-gateway.enabled
   - name: consul
     version: 11.4.32
@@ -88,7 +88,7 @@ dependencies:
     tags:
       - cf-internal
   - name: cfsign
-    version: 1.8.26
+    version: 1.8.27
     repository: oci://quay.io/codefresh/charts
     condition: cfsign.enabled
     tags:
@@ -268,25 +268,25 @@ dependencies:
     tags:
       - cf-internal
   - name: helm-repo-manager
-    version: 0.23.10
+    version: 0.23.14
     repository: oci://quay.io/codefresh/charts
     condition: helm-repo-manager.enabled
     tags:
       - cf-internal
   - name: hermes
-    version: 0.22.18
+    version: 0.22.22
     repository: oci://quay.io/codefresh/charts
     condition: hermes.enabled
     tags:
       - cf-internal
   - name: nomios
-    version: 0.12.9
+    version: 0.12.14
     repository: oci://quay.io/codefresh/charts
     condition: hermes.enabled
     tags:
       - cf-internal
   - name: cronus
-    version: 0.9.11
+    version: 0.9.15
     repository: oci://quay.io/codefresh/charts
     condition: hermes.enabled
     tags:
@@ -306,13 +306,13 @@ dependencies:
     tags:
       - cf-internal
   - name: argo-platform
-    version: 1.4187.0
+    version: 1.4200.0
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
     tags:
       - cf-internal
   - name: argo-hub-platform
-    version: 0.1.54
+    version: 0.1.61
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
     tags:
