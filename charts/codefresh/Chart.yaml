@@ -1,7 +1,7 @@
 apiVersion: v2
 description: Helm Chart for Codefresh On-Prem
 name: codefresh
-version: 2.11.32
+version: 2.11.33
 keywords:
   - codefresh
 home: https://codefresh.io/
@@ -19,17 +19,17 @@ annotations:
   # supported kinds are added, changed, deprecated, removed, fixed and security.
   artifacthub.io/changes: |-
     - kind: changed
-      description: 'Release 2.11.32'
+      description: 'Release 2.11.33'
       links:
         - name: 'Release notes'
-          url: 'https://github.com/codefresh-io/codefresh-onprem-helm/releases/tag/codefresh-2.11.32'
+          url: 'https://github.com/codefresh-io/codefresh-onprem-helm/releases/tag/codefresh-2.11.33'
 dependencies:
   - name: cf-common
     repository: oci://quay.io/codefresh/charts
     version: 0.18.1
   - name: internal-gateway
     repository: oci://quay.io/codefresh/charts
-    version: 0.12.3
+    version: 0.13.1
     condition: internal-gateway.enabled
   - name: consul
     version: 11.4.32
@@ -72,141 +72,141 @@ dependencies:
     repository: https://kubernetes.github.io/ingress-nginx
     condition: ingress-nginx.enabled
   - name: cluster-providers
-    version: 1.19.17-onprem-bc6038f
+    version: 1.19.18-onprem-892904f
     repository: oci://quay.io/codefresh/charts
     condition: cluster-providers.enabled
   - name: kube-integration
-    version: 1.33.14-onprem-675d340
+    version: 1.33.15-onprem-d6658fd
     repository: oci://quay.io/codefresh/charts
     condition: kube-integration.enabled
   - name: charts-manager
-    version: 1.28.6-onprem-dde519d
+    version: 1.28.18-onprem-5aa1ec5
     repository: oci://quay.io/codefresh/charts
     condition: charts-manager.enabled
   - name: cfsign
-    version: 1.8.22-onprem-89a82ee
+    version: 1.8.23-onprem-7554687
     repository: oci://quay.io/codefresh/charts
     condition: cfsign.enabled
   - name: tasker-kubernetes
-    version: 1.28.14-onprem-de4ce98
+    version: 1.28.15-onprem-1233dde
     repository: oci://quay.io/codefresh/charts
     condition: tasker-kubernetes.enabled
   - name: context-manager
-    version: 2.40.7-onprem-7abd7a9
+    version: 2.43.5-onprem-76b7df4
     repository: oci://quay.io/codefresh/charts
     condition: context-manager.enabled
   - name: pipeline-manager
-    version: 4.1.10-onprem-bc48dd2
+    version: 4.1.11-onprem-98d3c92
     repository: oci://quay.io/codefresh/charts
     condition: pipeline-manager.enabled
   - name: gitops-dashboard-manager
-    version: 1.16.14-onprem-305dd79
+    version: 1.16.21-onprem-08bddde
     repository: oci://quay.io/codefresh/charts
     condition: gitops-dashboard-manager.enabled
   - name: cfapi
     alias: cfapi
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi.enabled
   - name: cfapi
     alias: cfapi-auth
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-auth.enabled
   - name: cfapi
     alias: cfapi-internal
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-internal.enabled
   - name: cfapi
     alias: cfapi-ws
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-ws.enabled
   - name: cfapi
     alias: cfapi-admin
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-admin.enabled
   - name: cfapi
     alias: cfapi-endpoints
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-endpoints.enabled
   - name: cfapi
     alias: cfapi-terminators
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-terminators.enabled
   - name: cfapi
     alias: cfapi-sso-group-synchronizer
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-sso-group-synchronizer.enabled
   - name: cfapi
     alias: cfapi-buildmanager
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-buildmanager.enabled
   - name: cfapi
     alias: cfapi-cacheevictmanager
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-cacheevictmanager.enabled
   - name: cfapi
     alias: cfapi-eventsmanagersubscriptions
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-eventsmanagersubscriptions.enabled
   - name: cfapi
     alias: cfapi-kubernetesresourcemonitor
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-kubernetesresourcemonitor.enabled
   - name: cfapi
     alias: cfapi-environments
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-environments.enabled
   - name: cfapi
     alias: cfapi-gitops-resource-receiver
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-gitops-resource-receiver.enabled
   - name: cfapi
     alias: cfapi-downloadlogmanager
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-downloadlogmanager.enabled
   - name: cfapi
     alias: cfapi-teams
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-teams.enabled
   - name: cfapi
     alias: cfapi-kubernetes-endpoints
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-kubernetes-endpoints.enabled
   - name: cfapi
     alias: cfapi-test-reporting
-    version: 22.3.20-onprem-b2bfbe1
+    version: 22.3.21-onprem-666f874
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-test-reporting.enabled
   - name: cfui
-    version: 14.100.14-onprem-d8b299d
+    version: 14.100.16-onprem-6d7d814
     repository: oci://quay.io/codefresh/charts
     condition: cfui.enabled
   - name: k8s-monitor
-    version: 4.11.28-onprem-0314e70
+    version: 4.11.29-onprem-faec3e5
     repository: oci://quay.io/codefresh/charts
     condition: k8s-monitor.enabled
   - name: runtime-environment-manager
-    version: 4.1.6-onprem-ac7f3c2
+    version: 4.2.6-onprem-33e0aa3
     repository: oci://quay.io/codefresh/charts
     condition: runtime-environment-manager.enabled
   - name: cf-broadcaster
-    version: 1.15.10-onprem-46297d5
+    version: 1.15.11-onprem-7960450
     repository: oci://quay.io/codefresh/charts
     condition: cf-broadcaster.enabled
   - name: helm-repo-manager
@@ -227,20 +227,20 @@ dependencies:
     condition: hermes.enabled
   - name: cf-platform-analytics
     alias: cf-platform-analytics-platform
-    version: 0.53.11-onprem-06e4dc5
+    version: 0.53.12-onprem-41b6664
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
   - name: cf-platform-analytics
     alias: cf-platform-analytics-etlstarter
-    version: 0.53.11-onprem-06e4dc5
+    version: 0.53.12-onprem-41b6664
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
   - name: argo-platform
-    version: 1.4073.11-onprem-b44185d
+    version: 1.4074.11-onprem-e358813
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
   - name: argo-hub-platform
-    version: 0.1.42
+    version: 0.1.61
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
   - name: cf-oidc-provider
