@@ -1,0 +1,26 @@
+charts/codefresh/values.yaml
+  h_48b74706cf95a4 39,482,538,881,1331,1336
+charts/codefresh/Chart.yaml
+  s_509e3857dca863::t_bc3e33960d01a6 32,35,78,96,108,114,276,282,288,294,301,308,314,320
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "aaa5b7e9ad3e84882d072ed379df5c6d7bf12a2d",
+  "prompts": {},
+  "humans": {
+    "h_48b74706cf95a4": {
+      "author": "Bohdan Pysarenko <bohdan.pisarenko@octopus.com>"
+    }
+  },
+  "sessions": {
+    "s_509e3857dca863": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a8e1da17-3c78-4f8e-ab12-420455153f4d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Bohdan Pysarenko <bohdan.pisarenko@octopus.com>"
+    }
+  }
+}
