@@ -1,0 +1,16 @@
+charts/codefresh/Chart.yaml
+  h_51acfbafc7319b 4,25,28,78,127,134,141,148,155,162,169,176,183,190,197,204,211,218,225,232,239,246,270,301,308,314
+README.md
+  h_51acfbafc7319b 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7e596af3eb84db1fd1e5fc724ecf6d2250b884c6",
+  "prompts": {},
+  "humans": {
+    "h_51acfbafc7319b": {
+      "author": "vitaliichyrka <vitalii.chyrka@codefresh.io>"
+    }
+  }
+}

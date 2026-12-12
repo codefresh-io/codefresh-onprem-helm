@@ -1,0 +1,14 @@
+charts/codefresh/values.yaml
+  h_48b74706cf95a4 539,541-542
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a906e165e5d4c6b1d164fd366518500151ea7fd8",
+  "prompts": {},
+  "humans": {
+    "h_48b74706cf95a4": {
+      "author": "Bohdan Pysarenko <bohdan.pisarenko@octopus.com>"
+    }
+  }
+}
