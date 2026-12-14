@@ -535,7 +535,7 @@ postgresqlCleanJob:
 # @default -- See below
 runtimeImages:
   COMPOSE_IMAGE: quay.io/codefresh/compose:1.8.3@sha256:44f6f5b56cf55673eb5aeda25aa08ed2fd4322cc95dd7714e8f23564e336ddce
-  CONTAINER_LOGGER_IMAGE: quay.io/codefresh/cf-container-logger:2.0.53@sha256:de0f8f14863a48b6d617bee950992f23d1366f9c8ce1600e8df20fd7b2abb7a3
+  CONTAINER_LOGGER_IMAGE: quay.io/codefresh/cf-container-logger:2.0.55@sha256:ab48e46f851dc0159d95bd5f52c941c6725c0f9deb3a8f1fe852903696d78279
   DIND_IMAGE: quay.io/codefresh/dind:3.1.1@sha256:f29ce5885ffca6599b93ca3755ef6f2f34b5b544ca651415a7f34a9c0d00830a
   DOCKER_BUILDER_IMAGE: quay.io/codefresh/cf-docker-builder:1.7.24@sha256:737070a65f03ea41377e2c50b140632eed1905ebf58a2549ac4c387913a2aa51
   DOCKER_PULLER_IMAGE: quay.io/codefresh/cf-docker-puller:8.0.80@sha256:049ac17a51ac6deb14dbe0a690729eacd91262002ba6d144555613d75247c2af
