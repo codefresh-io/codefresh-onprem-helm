@@ -1,0 +1,21 @@
+charts/codefresh/Chart.yaml
+  s_668f5049086886::t_3a2157ea3b15ad 4,18,22,25
+README.md
+  s_668f5049086886::t_4bff3a80645b28 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fadebfc1184b9dd15ee1c55de3a8395f66860bbe",
+  "prompts": {},
+  "sessions": {
+    "s_668f5049086886": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f6322490-2c18-4fa7-91ec-575ad7666dd8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "andrii-codefresh <andrii@codefresh.io>"
+    }
+  }
+}
