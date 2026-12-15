@@ -1,7 +1,7 @@
 apiVersion: v2
 description: Helm Chart for Codefresh On-Prem
 name: codefresh
-version: 2.11.33
+version: 2.11.34
 keywords:
   - codefresh
 home: https://codefresh.io/
