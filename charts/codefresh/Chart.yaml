@@ -22,7 +22,7 @@ annotations:
   #     description: ""
   artifacthub.io/changes: |
     - kind: changed
-      description: 'Release 2.13.8
+      description: 'Release 2.13.8'
       links:
         - name: 'Release notes'
           url: 'https://github.com/codefresh-io/codefresh-onprem-helm/releases/tag/codefresh-2.13.8'
