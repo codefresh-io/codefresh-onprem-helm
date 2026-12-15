@@ -14,7 +14,7 @@ gencerts:
   image:
     registry: us-docker.pkg.dev/codefresh-inc/public-gcr-io
     repository: codefresh/kubectl
-    tag: 1.37.2-cf-2
+    tag: 1.37.3-cf-1
   rbac:
     enabled: true
   ttlSecondsAfterFinished: 300
@@ -590,7 +590,7 @@ cfapi: &cf-api
       # Number of trusted proxies in front of cf-api, controls how the client IP is derived
       # from X-Forwarded-For for the API keys IP allowlist.
       TRUSTED_PROXY_COUNT: "2"
-      
+
       # -- Feature store configuration
       # If enabled, the results of reading feature sources from the database will be cached in memory
       # for the duration specified by DB_FEATURE_SOURCES_CACHE_TTL_MS.
@@ -878,7 +878,7 @@ cfsign:
       image:
         registry: us-docker.pkg.dev/codefresh-inc/public-gcr-io
         repository: codefresh/curl
-        tag: 8.23.0-cf-1
+        tag: 8.24.0-cf-1
   affinity: {}
   nodeSelector: {}
   podSecurityContext: {}
