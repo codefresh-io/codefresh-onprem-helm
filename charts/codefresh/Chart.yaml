@@ -267,7 +267,7 @@ dependencies:
     tags:
       - cf-internal
   - name: cf-broadcaster
-    version: 1.15.25-onprem-890af44
+    version: 1.15.26-onprem-29bed2f
     repository: oci://quay.io/codefresh/charts
     condition: cf-broadcaster.enabled
     tags:
