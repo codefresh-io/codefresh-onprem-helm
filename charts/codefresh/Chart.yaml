@@ -1,7 +1,7 @@
 apiVersion: v2
 description: Helm Chart for Codefresh On-Prem
 name: codefresh
-version: 2.11.34
+version: 2.11.35
 keywords:
   - codefresh
 home: https://codefresh.io/
@@ -19,17 +19,17 @@ annotations:
   # supported kinds are added, changed, deprecated, removed, fixed and security.
   artifacthub.io/changes: |-
     - kind: changed
-      description: 'Release 2.11.34'
+      description: 'Release 2.11.35'
       links:
         - name: 'Release notes'
-          url: 'https://github.com/codefresh-io/codefresh-onprem-helm/releases/tag/codefresh-2.11.34'
+          url: 'https://github.com/codefresh-io/codefresh-onprem-helm/releases/tag/codefresh-2.11.35'
 dependencies:
   - name: cf-common
     repository: oci://quay.io/codefresh/charts
     version: 0.18.1
   - name: internal-gateway
     repository: oci://quay.io/codefresh/charts
-    version: 0.13.1
+    version: 0.13.2
     condition: internal-gateway.enabled
   - name: consul
     version: 11.4.32
@@ -72,35 +72,35 @@ dependencies:
     repository: https://kubernetes.github.io/ingress-nginx
     condition: ingress-nginx.enabled
   - name: cluster-providers
-    version: 1.19.18-onprem-892904f
+    version: 1.19.19-onprem-716cd7d
     repository: oci://quay.io/codefresh/charts
     condition: cluster-providers.enabled
   - name: kube-integration
-    version: 1.33.15-onprem-d6658fd
+    version: 1.33.16-onprem-226831d
     repository: oci://quay.io/codefresh/charts
     condition: kube-integration.enabled
   - name: charts-manager
-    version: 1.28.18-onprem-5aa1ec5
+    version: 1.28.8-onprem-be2bbd0
     repository: oci://quay.io/codefresh/charts
     condition: charts-manager.enabled
   - name: cfsign
-    version: 1.8.23-onprem-7554687
+    version: 1.8.24-onprem-11a1698
     repository: oci://quay.io/codefresh/charts
     condition: cfsign.enabled
   - name: tasker-kubernetes
-    version: 1.28.15-onprem-1233dde
+    version: 1.28.16-onprem-795f70d
     repository: oci://quay.io/codefresh/charts
     condition: tasker-kubernetes.enabled
   - name: context-manager
-    version: 2.43.5-onprem-76b7df4
+    version: 2.40.9-onprem-5d5e83f
     repository: oci://quay.io/codefresh/charts
     condition: context-manager.enabled
   - name: pipeline-manager
-    version: 4.1.11-onprem-98d3c92
+    version: 4.1.12-onprem-5b4670b
     repository: oci://quay.io/codefresh/charts
     condition: pipeline-manager.enabled
   - name: gitops-dashboard-manager
-    version: 1.16.21-onprem-08bddde
+    version: 1.16.16-onprem-586df77
     repository: oci://quay.io/codefresh/charts
     condition: gitops-dashboard-manager.enabled
   - name: cfapi
@@ -194,19 +194,19 @@ dependencies:
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-test-reporting.enabled
   - name: cfui
-    version: 14.100.17-onprem-8777e9d
+    version: 14.100.18-onprem-8a163e5
     repository: oci://quay.io/codefresh/charts
     condition: cfui.enabled
   - name: k8s-monitor
-    version: 4.11.29-onprem-faec3e5
+    version: 4.11.30-onprem-20ac9a9
     repository: oci://quay.io/codefresh/charts
     condition: k8s-monitor.enabled
   - name: runtime-environment-manager
-    version: 4.2.6-onprem-33e0aa3
+    version: 4.1.8-onprem-3923d3b
     repository: oci://quay.io/codefresh/charts
     condition: runtime-environment-manager.enabled
   - name: cf-broadcaster
-    version: 1.15.11-onprem-7960450
+    version: 1.15.12-onprem-fe576dc
     repository: oci://quay.io/codefresh/charts
     condition: cf-broadcaster.enabled
   - name: helm-repo-manager
@@ -227,12 +227,12 @@ dependencies:
     condition: hermes.enabled
   - name: cf-platform-analytics
     alias: cf-platform-analytics-platform
-    version: 0.53.12-onprem-41b6664
+    version: 0.53.13-onprem-ab8aa93
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
   - name: cf-platform-analytics
     alias: cf-platform-analytics-etlstarter
-    version: 0.53.12-onprem-41b6664
+    version: 0.53.13-onprem-ab8aa93
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
   - name: argo-platform
@@ -240,7 +240,7 @@ dependencies:
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
   - name: argo-hub-platform
-    version: 0.1.61
+    version: 0.1.62
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
   - name: cf-oidc-provider
