@@ -1,0 +1,14 @@
+charts/codefresh/values.yaml
+  h_9fd7d1a18c4091 17,593,881
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d4991ed5488bbb85d06687d554c39bb4816b897f",
+  "prompts": {},
+  "humans": {
+    "h_9fd7d1a18c4091": {
+      "author": "Alina <alina.shportiuk@codefresh.io>"
+    }
+  }
+}
