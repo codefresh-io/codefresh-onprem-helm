@@ -82,7 +82,7 @@ dependencies:
     tags:
       - cf-internal
   - name: charts-manager
-    version: 1.29.1
+    version: 1.29.2
     repository: oci://quay.io/codefresh/charts
     condition: charts-manager.enabled
     tags:
