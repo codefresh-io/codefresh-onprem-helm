@@ -262,7 +262,7 @@ dependencies:
     tags:
       - cf-internal
   - name: cf-broadcaster
-    version: 1.16.0
+    version: 1.16.1
     repository: oci://quay.io/codefresh/charts
     condition: cf-broadcaster.enabled
     tags:
