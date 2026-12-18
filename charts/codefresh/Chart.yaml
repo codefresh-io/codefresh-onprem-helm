@@ -1,7 +1,7 @@
 apiVersion: v2
 description: Helm Chart for Codefresh On-Prem
 name: codefresh
-version: 2.13.8
+version: 2.13.9
 keywords:
   - codefresh
 home: https://codefresh.io/
@@ -22,10 +22,10 @@ annotations:
   #     description: ""
   artifacthub.io/changes: |
     - kind: changed
-      description: 'Release 2.13.8'
+      description: 'Release 2.13.9'
       links:
         - name: 'Release notes'
-          url: 'https://github.com/codefresh-io/codefresh-onprem-helm/releases/tag/codefresh-2.13.8'
+          url: 'https://github.com/codefresh-io/codefresh-onprem-helm/releases/tag/codefresh-2.13.9'
 dependencies:
   - name: cf-common
     repository: oci://quay.io/codefresh/charts
@@ -117,7 +117,7 @@ dependencies:
     tags:
       - cf-internal
   - name: gitops-dashboard-manager
-    version: 1.16.22-onprem-88a937c
+    version: 1.16.23-onprem-d1fbfcf
     repository: oci://quay.io/codefresh/charts
     condition: gitops-dashboard-manager.enabled
     tags:
@@ -311,13 +311,13 @@ dependencies:
     tags:
       - cf-internal
   - name: argo-platform
-    version: 1.4191.0-onprem-2932cb1
+    version: 1.4193.0-onprem-ef2034e
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
     tags:
       - cf-internal
   - name: argo-hub-platform
-    version: 0.1.61
+    version: 0.1.62
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
     tags:
