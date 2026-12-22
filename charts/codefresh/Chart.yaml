@@ -112,7 +112,7 @@ dependencies:
     tags:
       - cf-internal
   - name: gitops-dashboard-manager
-    version: 1.16.26
+    version: 1.16.27
     repository: oci://quay.io/codefresh/charts
     condition: gitops-dashboard-manager.enabled
     tags:
@@ -306,13 +306,13 @@ dependencies:
     tags:
       - cf-internal
   - name: argo-platform
-    version: 1.4200.0
+    version: 1.4206.0
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
     tags:
       - cf-internal
   - name: argo-hub-platform
-    version: 0.1.61
+    version: 0.1.62
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
     tags:
