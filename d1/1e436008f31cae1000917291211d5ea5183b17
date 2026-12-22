@@ -1,0 +1,20 @@
+README.md.gotmpl
+  s_55e1529741fde5::t_abfeb17c36b4d5 64,2737-2744
+  s_55e1529741fde5::t_29424a72ccbef7 2745
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d11e436008f31cae1000917291211d5ea5183b17",
+  "prompts": {},
+  "sessions": {
+    "s_55e1529741fde5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "029ed490-e88b-4edb-aed5-9794a39ca834",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Alina <alina.shportiuk@codefresh.io>"
+    }
+  }
+}
