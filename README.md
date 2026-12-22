@@ -2724,7 +2724,7 @@ See the [Codefresh On-Premises 2.13 release notes](https://codefresh.io/docs/doc
 > **Breaking changes**
 >
 > - MongoDB connection string parameters `useNewUrlParser` and `useUnifiedTopology` are no longer accepted and must be removed. An application using a URI containing these parameters will fail on startup.
->   Applicable to the values `.global.mongoURI` and `.global.mongodbOptions` and any other MongoDB connection string used by the application.
+>    Applicable to the values `.global.mongoURI` and `.global.mongodbOptions` and any other MongoDB connection string used by the application.
 
 ## Troubleshooting
 
