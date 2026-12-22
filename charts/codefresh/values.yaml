@@ -539,15 +539,15 @@ runtimeImages:
   DIND_IMAGE: quay.io/codefresh/dind:3.1.2@sha256:49b494e143e2706ddeb38b782bb5c1cdbab0b25b090ecf664169f0df1591f429
   DOCKER_BUILDER_IMAGE: quay.io/codefresh/cf-docker-builder:1.7.28@sha256:1f5df12ee74b6c26cfcb2ff49c2379b08e0223561d1211fe6e89404b8f3baf0d
   DOCKER_PULLER_IMAGE: quay.io/codefresh/cf-docker-puller:8.0.86@sha256:152c195cefa08185011b5242b22c44dd393377de50c743691ff25c9762791a79
-  DOCKER_PUSHER_IMAGE: quay.io/codefresh/cf-docker-pusher:6.0.70@sha256:f3de4a0852db4d54dd8398502bdf8f47cd4cb4f449c727a3421e388e84ee4c38
+  DOCKER_PUSHER_IMAGE: quay.io/codefresh/cf-docker-pusher:6.0.72@sha256:0150d687fb68410b8887bd5a1426502ce4bfaa75052cadb92ed0c70f9a156b6b
   ENGINE_IMAGE: quay.io/codefresh/engine:4.0.0@sha256:c470f9411f60d860f5abc77f8a9be72f62b04fbaa43441fbe6fbcd1b7339aed8
   FS_OPS_IMAGE: quay.io/codefresh/fs-ops:1.2.18@sha256:63498e87c9ab553f52d4507fd5b6d9d4878c23143d022d77f101ff857064f0c9
   GIT_CLONE_IMAGE: quay.io/codefresh/cf-git-cloner:10.4.0@sha256:a91a9fe9ec0cc2830acb9e342e60a93e1dafac818451ff2685570a86a462795a
   KUBE_DEPLOY: quay.io/codefresh/cf-deploy-kubernetes:19.0.7@sha256:028d81aa0b20745cc8d8b02c278922d6c2e1ea727dadb8a7b79ebc882f27fa5c
   PIPELINE_DEBUGGER_IMAGE: quay.io/codefresh/cf-debugger:1.3.22@sha256:d8fc88ded0534e5a00c377fad2ecb245fc38636d1b5c1b71799dd033ceb3012d
   TEMPLATE_ENGINE: quay.io/codefresh/pikolo:0.15.36@sha256:847a5a4039c4fed7807b16628d6a2e95bead55d5542b8370258ce51d25c89c43
-  CR_6177_FIXER: docker.io/library/alpine:3.24
-  GC_BUILDER_IMAGE: docker.io/library/alpine:3.24
+  CR_6177_FIXER: docker.io/library/alpine:3.25
+  GC_BUILDER_IMAGE: docker.io/library/alpine:3.25
 
 #--------------------
 # Codefresh subcharts
