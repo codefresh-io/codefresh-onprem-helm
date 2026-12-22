@@ -61,6 +61,7 @@ Helm chart for deploying [Codefresh On-Premises](https://codefresh.io/docs/docs/
   - [To 2.11.0](#to-2-11-0)
   - [To 2.12.0](#to-2-12-0)
   - [To 2.13.0](#to-2-13-0)
+  - [To 2.13.10](#to-2-13-10)
 - [Rollback](#rollback)
 - [Troubleshooting](#troubleshooting)
 - [Values](#values)
@@ -2716,6 +2717,15 @@ See the [Codefresh On-Premises 2.13 release notes](https://codefresh.io/docs/doc
 #### Changes in MongoDB schema:
 
 - Changes in indexes: follow [Maintaining MongoDB indexes](#maintaining-mongodb-indexes) guide to meet index requirements *before* the upgrade process.
+
+### To 2-13-10
+
+> [!WARNING]
+> **BREAKING CHANGES**
+>
+> Mongo connection string
+>
+> `useNewUrlParser` and `useUnifiedTopology` are no longer accepted, neither as URI parameters nor as client options. A URI such as `mongodb://host/db?useUnifiedTopology=true` now fails on startup. Applies to `MONGO_URI`, `MONGO_URI_ARCHIVE`, `MONGO_URI_ANNOTATION` and the logs DB URI. On-prem installs with an external MongoDB must remove these parameters.
 
 ## Troubleshooting
 
