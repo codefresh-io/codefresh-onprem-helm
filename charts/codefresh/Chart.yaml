@@ -75,43 +75,43 @@ dependencies:
     repository: https://kubernetes.github.io/ingress-nginx
     condition: ingress-nginx.enabled
   - name: cluster-providers
-    version: 1.20.13-onprem-7e7e561
+    version: 1.20.14-onprem-c64c474
     repository: oci://quay.io/codefresh/charts
     condition: cluster-providers.enabled
     tags:
       - cf-internal
   - name: kube-integration
-    version: 2.1.20-onprem-4b6947d
+    version: 2.1.22-onprem-a6dcfeb
     repository: oci://quay.io/codefresh/charts
     condition: kube-integration.enabled
     tags:
       - cf-internal
   - name: charts-manager
-    version: 1.28.19-onprem-40c4d61
+    version: 1.28.21-onprem-63add39
     repository: oci://quay.io/codefresh/charts
     condition: charts-manager.enabled
     tags:
       - cf-internal
   - name: cfsign
-    version: 1.8.27
+    version: 1.8.28-onprem-691c3c6
     repository: oci://quay.io/codefresh/charts
     condition: cfsign.enabled
     tags:
       - cf-internal
   - name: tasker-kubernetes
-    version: 1.29.17-onprem-a6e34fc
+    version: 1.29.18-onprem-d2bb3e4
     repository: oci://quay.io/codefresh/charts
     condition: tasker-kubernetes.enabled
     tags:
       - cf-internal
   - name: context-manager
-    version: 2.43.6-onprem-8065777
+    version: 2.43.8-onprem-803b8e3
     repository: oci://quay.io/codefresh/charts
     condition: context-manager.enabled
     tags:
       - cf-internal
   - name: pipeline-manager
-    version: 4.3.11-onprem-ebf7ca0
+    version: 4.3.12-onprem-526b9af
     repository: oci://quay.io/codefresh/charts
     condition: pipeline-manager.enabled
     tags:
@@ -124,188 +124,188 @@ dependencies:
       - cf-internal
   - name: cfapi
     alias: cfapi
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-auth
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-auth.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-internal
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-internal.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-ws
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-ws.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-admin
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-admin.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-endpoints
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-endpoints.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-terminators
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-terminators.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-sso-group-synchronizer
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-sso-group-synchronizer.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-buildmanager
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-buildmanager.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-cacheevictmanager
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-cacheevictmanager.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-eventsmanagersubscriptions
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-eventsmanagersubscriptions.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-kubernetesresourcemonitor
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-kubernetesresourcemonitor.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-environments
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-environments.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-gitops-resource-receiver
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-gitops-resource-receiver.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-downloadlogmanager
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-downloadlogmanager.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-teams
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-teams.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-kubernetes-endpoints
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-kubernetes-endpoints.enabled
     tags:
       - cf-internal
   - name: cfapi
     alias: cfapi-test-reporting
-    version: 22.16.8-onprem-4e23c3e
+    version: 22.16.11-onprem-92edb0d
     repository: oci://quay.io/codefresh/charts
     condition: cfapi-test-reporting.enabled
     tags:
       - cf-internal
   - name: cfui
-    version: 14.102.14-onprem-4211f7d
+    version: 14.102.15-onprem-0a5f964
     repository: oci://quay.io/codefresh/charts
     condition: cfui.enabled
     tags:
       - cf-internal
   - name: k8s-monitor
-    version: 4.12.11-onprem-7c34d18
+    version: 4.12.12-onprem-e748651
     repository: oci://quay.io/codefresh/charts
     condition: k8s-monitor.enabled
     tags:
       - cf-internal
   - name: runtime-environment-manager
-    version: 4.2.7-onprem-a729b88
+    version: 4.2.9-onprem-1631d3c
     repository: oci://quay.io/codefresh/charts
     condition: runtime-environment-manager.enabled
     tags:
       - cf-internal
   - name: cf-broadcaster
-    version: 1.15.26-onprem-29bed2f
+    version: 1.15.28-onprem-9216bb9
     repository: oci://quay.io/codefresh/charts
     condition: cf-broadcaster.enabled
     tags:
       - cf-internal
   - name: helm-repo-manager
-    version: 0.23.15
+    version: 0.23.13-onprem-68eb413
     repository: oci://quay.io/codefresh/charts
     condition: helm-repo-manager.enabled
     tags:
       - cf-internal
   - name: hermes
-    version: 0.22.22
+    version: 0.22.24-onprem-c216719
     repository: oci://quay.io/codefresh/charts
     condition: hermes.enabled
     tags:
       - cf-internal
   - name: nomios
-    version: 0.12.14
+    version: 0.12.15-onprem-ca4d5a2
     repository: oci://quay.io/codefresh/charts
     condition: hermes.enabled
     tags:
       - cf-internal
   - name: cronus
-    version: 0.9.15
+    version: 0.9.13-onprem-1548add
     repository: oci://quay.io/codefresh/charts
     condition: hermes.enabled
     tags:
       - cf-internal
   - name: cf-platform-analytics
     alias: cf-platform-analytics-platform
-    version: 0.55.28-onprem-f79e83c
+    version: 0.55.30-onprem-010f247
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
     tags:
       - cf-internal
   - name: cf-platform-analytics
     alias: cf-platform-analytics-etlstarter
-    version: 0.55.28-onprem-f79e83c
+    version: 0.55.30-onprem-010f247
     repository: oci://quay.io/codefresh/charts
     condition: argo-platform.enabled
     tags:
