@@ -1,0 +1,16 @@
+charts/codefresh/values.yaml
+  h_e5037b46dfdc11 537-541,543,546-550
+charts/codefresh/Chart.yaml
+  h_e5037b46dfdc11 73,79,85,91,97,103,109,122,129,136,143,150,157,164,171,178,185,192,199,206,213,220,227,234,241,247,259,265,277,283,289,296,303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "81b0605065543f9cbe5aba3f29e3b1ad0a45759a",
+  "prompts": {},
+  "humans": {
+    "h_e5037b46dfdc11": {
+      "author": "Zhenya Tikhonov <zhenya.tikhonov@octopus.com>"
+    }
+  }
+}
