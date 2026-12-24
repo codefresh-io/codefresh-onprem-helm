@@ -1,0 +1,28 @@
+README.md
+  s_bb3b0c5a20e668::t_a00cdd52007a6e 271
+  s_bb3b0c5a20e668::t_2ee05c30698bfd 270
+README.md.gotmpl
+  s_bb3b0c5a20e668::t_2ee05c30698bfd 272
+  s_bb3b0c5a20e668::t_a00cdd52007a6e 273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dff23b4796fc2b7e43a24d23f987f85f50d576f1",
+  "prompts": {},
+  "humans": {
+    "h_51acfbafc7319b": {
+      "author": "vitaliichyrka <vitalii.chyrka@codefresh.io>"
+    }
+  },
+  "sessions": {
+    "s_bb3b0c5a20e668": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "efb17db2-ea36-453a-accc-a7a0dc0eaaba",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "vitaliichyrka <vitalii.chyrka@codefresh.io>"
+    }
+  }
+}
