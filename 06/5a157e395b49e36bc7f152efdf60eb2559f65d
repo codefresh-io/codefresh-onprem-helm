@@ -1,0 +1,16 @@
+README.md
+  h_9fd7d1a18c4091 2730
+README.md.gotmpl
+  h_9fd7d1a18c4091 2746
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "065a157e395b49e36bc7f152efdf60eb2559f65d",
+  "prompts": {},
+  "humans": {
+    "h_9fd7d1a18c4091": {
+      "author": "Alina <alina.shportiuk@codefresh.io>"
+    }
+  }
+}

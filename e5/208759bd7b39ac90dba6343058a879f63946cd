@@ -1,0 +1,16 @@
+README.md
+  h_e5037b46dfdc11 2727
+README.md.gotmpl
+  h_e5037b46dfdc11 2743
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e5208759bd7b39ac90dba6343058a879f63946cd",
+  "prompts": {},
+  "humans": {
+    "h_e5037b46dfdc11": {
+      "author": "Zhenya Tikhonov <zhenya.tikhonov@octopus.com>"
+    }
+  }
+}
