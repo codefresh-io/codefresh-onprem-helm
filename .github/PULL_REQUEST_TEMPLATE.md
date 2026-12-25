@@ -16,11 +16,15 @@
 
 ## Docs
 
-# Related tickets
+---
+
+# Internal notes
+
+## Related tickets
 
 * Closes <ticket number, i.e. CFS-15192>
 
-# PR Comments
+## PR Comments
 
 Add the following comments to the PR:
 
