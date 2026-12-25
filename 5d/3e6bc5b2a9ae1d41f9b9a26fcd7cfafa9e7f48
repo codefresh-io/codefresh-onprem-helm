@@ -1,0 +1,15 @@
+.github/PULL_REQUEST_TEMPLATE.md
+  h_e5037b46dfdc11 19,21-23,27
+  h_e5037b46dfdc11 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5d3e6bc5b2a9ae1d41f9b9a26fcd7cfafa9e7f48",
+  "prompts": {},
+  "humans": {
+    "h_e5037b46dfdc11": {
+      "author": "Zhenya Tikhonov <zhenya.tikhonov@octopus.com>"
+    }
+  }
+}
